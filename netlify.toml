@@ -1,0 +1,14 @@
+# Netlify publica la carpeta web/ tal cual: no hay paso de compilación.
+# (Las páginas de web/ se regeneran a mano con: python tools/build.py)
+[build]
+  publish = "web"
+
+[[headers]]
+  for = "/*.html"
+  [headers.values]
+    Cache-Control = "no-cache"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"

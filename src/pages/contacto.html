@@ -1,0 +1,80 @@
+<!-- title: Contacto — MYH Motorhome -->
+<!-- description: Armá tu consulta en tres pasos y enviala por WhatsApp. Fábrica en Diagonal Ica 1807, Córdoba Capital. -->
+
+<section class="cot" id="contacto">
+  <div class="wrap cot__grid">
+    <div class="cot__form">
+      <p class="eyebrow eyebrow--light"><span class="eyebrow__tick"></span>Empezá tu consulta</p>
+      <h1 class="h2 h2--light rv-stretch">Contanos qué tenés <em>en mente.</em></h1>
+      <p class="lead lead--light rv">Marcá tres opciones y sale el mensaje por WhatsApp.</p>
+
+      <form id="cotForm" class="pick" onsubmit="return false">
+        <fieldset>
+          <legend><b>1</b> ¿Qué necesitás?</legend>
+          <div class="chips">
+            <label><input type="radio" name="servicio" data-needs="vm" value="fabricar un motorhome completo" checked><span>Fabricación completa</span></label>
+            <label><input type="radio" name="servicio" data-needs="vm" value="fabricar un motorhome por etapas"><span>Por etapas</span></label>
+            <label><input type="radio" name="servicio" data-needs="v" value="una elevación de techo"><span>Elevación de techo</span></label>
+            <label><input type="radio" name="servicio" data-needs="v" value="una reparación"><span>Reparación</span></label>
+            <label><input type="radio" name="servicio" data-needs="m" value="comprar una unidad terminada"><span>Comprar una unidad</span></label>
+          </div>
+        </fieldset>
+        <fieldset data-f="vehiculo">
+          <legend><b>2</b> ¿Sobre qué vehículo?</legend>
+          <div class="chips">
+            <label><input type="radio" name="vehiculo" value="Toyota Hiace" checked><span>Toyota Hiace</span></label>
+            <label><input type="radio" name="vehiculo" value="Mercedes-Benz Sprinter"><span>Sprinter</span></label>
+            <label><input type="radio" name="vehiculo" value="Renault Master"><span>Master</span></label>
+            <label><input type="radio" name="vehiculo" value="Fiat Ducato"><span>Ducato</span></label>
+            <label><input type="radio" name="vehiculo" value="Ford Transit"><span>Transit</span></label>
+            <label><input type="radio" name="vehiculo" value="otro vehículo"><span>Otro</span></label>
+            <label><input type="radio" name="vehiculo" value="todavía no tengo vehículo"><span>Todavía no tengo</span></label>
+          </div>
+        </fieldset>
+        <fieldset data-f="modelo">
+          <legend><b>3</b> ¿Qué modelo te interesa?</legend>
+          <div class="chips">
+            <label><input type="radio" name="modelo" value="Esencial"><span>Esencial</span></label>
+            <label><input type="radio" name="modelo" value="Confort"><span>Confort</span></label>
+            <label><input type="radio" name="modelo" value="Premium" checked><span>Premium</span></label>
+            <label><input type="radio" name="modelo" value="a medida"><span>A medida</span></label>
+          </div>
+        </fieldset>
+      </form>
+    </div>
+
+    <aside class="orden" aria-live="polite">
+      <div class="orden__head">
+        <img class="orden__logo" src="assets/logo.png?v={{v}}" alt="" width="54" height="54">
+        <div><b>Orden de consulta</b><span>MYH Motorhome · Córdoba</span></div>
+      </div>
+      <dl class="orden__rows">
+        <div><dt>Servicio</dt><dd id="oServ">Fabricación completa</dd></div>
+        <div><dt>Vehículo</dt><dd id="oVeh">Toyota Hiace</dd></div>
+        <div><dt>Modelo</dt><dd id="oMod">Premium</dd></div>
+      </dl>
+      <p class="orden__msg" id="oMsg">Hola MYH, quiero fabricar un motorhome completo. Vehículo: Toyota Hiace. Modelo que me interesa: Premium.</p>
+      <a class="btn btn--wa" id="oSend" href="https://wa.me/5493518550457?text=Hola%20MYH%2C%20quiero%20fabricar%20un%20motorhome%20completo.%20Veh%C3%ADculo%3A%20Toyota%20Hiace.%20Modelo%20que%20me%20interesa%3A%20Premium." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg><span>Enviar por WhatsApp</span></a>
+      <p class="orden__foot">351 855 0457</p>
+    </aside>
+  </div>
+</section>
+
+<section class="datos">
+  <div class="wrap datos__grid">
+    <figure class="datos__fig rv">
+      <img src="assets/fotos/fabian-taller.webp?v={{v}}" alt="Un integrante de MYH en la fábrica, con un motorhome detrás" loading="lazy" width="720" height="736">
+    </figure>
+    <div class="datos__txt">
+      <h2 class="h2 rv-stretch">O pasá por <em>la fábrica.</em></h2>
+      <p class="lead rv">Diagonal Ica 1807, Córdoba Capital.</p>
+      <div class="datos__links rv">
+        <a class="clink" href="https://wa.me/5493518550457" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#wa"/></svg><span>351 855 0457</span></a>
+        <a class="clink" href="https://www.instagram.com/myhmotorhome/" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#ig"/></svg><span>@myhmotorhome</span></a>
+      </div>
+      <div class="datos__cta rv">
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Diagonal+Ica+1807+C%C3%B3rdoba+Argentina" target="_blank" rel="noopener"><span>Cómo llegar</span><svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
